@@ -1,0 +1,23 @@
+{
+  "name": "testing",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev:admin": "nuxt dev apps/admin",
+    "dev:console": "nuxt dev apps/console",
+    "dev:full": "nuxt dev apps/all",
+    "build:admin": "nuxt build apps/admin",
+    "build:console": "nuxt build apps/console",
+    "build:full": "nuxt build apps/all",
+    "preview:admin": "nuxt preview apps/admin",
+    "preview:console": "nuxt preview apps/console",
+    "preview:full": "nuxt preview apps/all"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.3",
+    "nuxt": "^4.4.8",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.38",
+    "vue-router": "^5.1.0"
+  }
+}
